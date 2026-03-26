@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  font-family: 'Inter', 'Roboto', sans-serif;
+  background: linear-gradient(135deg, #0d1117 0%, #161b22 100%);
+  color: #c9d1d9;
+  min-height: 100vh;
+}
+* {
+  box-sizing: border-box;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0d1117; 
+}
+::-webkit-scrollbar-thumb {
+  background: #30363d; 
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8b949e; 
+}
+
+/* Enhancing Paper and Table aesthetics globally */
+.MuiPaper-root {
+  background: rgba(30, 30, 30, 0.6) !important;
+  backdrop-filter: blur(10px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3) !important;
+}
+
+.MuiTableCell-root {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+.MuiButton-root {
+  text-transform: none !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+}
+
+.MuiButton-containedPrimary {
+  background: linear-gradient(90deg, #4A00E0, #8E2DE2) !important;
+}
+
+.MuiButton-containedSecondary {
+  background: linear-gradient(90deg, #00C9FF, #92FE9D) !important;
+  color: #121212 !important;
+}
+
+.MuiAppBar-root {
+  background: rgba(13, 17, 23, 0.8) !important;
+  backdrop-filter: blur(15px) !important;
+  border-bottom: 1px solid rgba(255,255,255,0.1) !important;
+}
