@@ -1,0 +1,4 @@
+node_modules/
+military_assets.sqlite
+.env
+.npm
